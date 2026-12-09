@@ -17,7 +17,7 @@ var ROUTES = [
       template: 'CAO Support Applications (Offboarding)', active: true },
     { order: 200, name: 'ITS Apps Finance', group: '0332deb09773995030aab2a3f153af04',
       depts: ['1478c76e97e02510cc467d021153afa6', '9078c76e97e02510cc467d021153afa5'],
-      template: 'Finance Support Applications (Offboarding)', active: false },
+      template: 'Finance Support Applications (Offboarding)', active: true },
     { order: 300, name: 'ITS Apps DevOps', group: 'cb329eb09773995030aab2a3f153af17',
       depts: ['1c78c76e97e02510cc467d021153afa4', '1478c76e97e02510cc467d021153afa6', 'd078c76e97e02510cc467d021153afa7'],
       template: 'DevOps Support Applications (Offboarding)', active: true },

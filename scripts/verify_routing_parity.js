@@ -9,7 +9,9 @@ function legacyGroups(dept) {
     var g = [];
     if (dept == 'd078c76e97e02510cc467d021153afa4' || dept == '1078c76e97e02510cc467d021153afa7' || dept == '1c78c76e97e02510cc467d021153afb4')
         g.push('87329e3c97fb9550cc467d021153af93'); // CAO
-    // Finance block is commented out in legacy
+    // Finance: commented out in the legacy script, but enabled per QA (Dec 2026)
+    if (dept == '1478c76e97e02510cc467d021153afa6' || dept == '9078c76e97e02510cc467d021153afa5')
+        g.push('0332deb09773995030aab2a3f153af04'); // ITS Apps Finance
     if (dept == '1c78c76e97e02510cc467d021153afa4' || dept == '1478c76e97e02510cc467d021153afa6' || dept == 'd078c76e97e02510cc467d021153afa7') {
         g.push('cb329eb09773995030aab2a3f153af17'); // DevOps
         g.push('8f32deb09773995030aab2a3f153af1c'); // HHS Analyst

@@ -31,7 +31,7 @@ Department names come from the comments in the legacy script. **Verify each sys_
 | Order | Name | Group sys_id | Departments | Template | Active |
 |---|---|---|---|---|---|
 | 100 | CAO Support | `87329e3c97fb9550cc467d021153af93` | `d078c76e…afa4` (County Assessor's), `1078c76e…afa7` (LUESA), `1c78c76e…afb4` (Tax Collector) | CAO Support Applications (Offboarding) | ✅ |
-| 200 | ITS Apps Finance | `0332deb09773995030aab2a3f153af04` | `1478c76e…afa6` (Public Health), `9078c76e…afa5` (DSS) | Finance Support Applications (Offboarding) | ❌ (commented out in legacy) |
+| 200 | ITS Apps Finance | `0332deb09773995030aab2a3f153af04` | `1478c76e…afa6` (Public Health), `9078c76e…afa5` (DSS) | Finance Support Applications (Offboarding) | ✅ (commented out in legacy; enabled per QA) |
 | 300 | ITS Apps DevOps | `cb329eb09773995030aab2a3f153af17` | `1c78c76e…afa4` (CSS), `1478c76e…afa6` (Public Health), `d078c76e…afa7` (Medical Examiner) | DevOps Support Applications (Offboarding) | ✅ |
 | 400 | ITS Apps HHS Analyst | `8f32deb09773995030aab2a3f153af1c` | same as DevOps | HHS Analyst Support Applications (Offboarding) | ✅ |
 | 500 | ITS Apps LUESA and Library | `83329eb09773995030aab2a3f153afeb` | `1478c76e…afa6` (Public Health), `1078c76e…afa7` (LUESA) | LUESA and Library Support Applications (Offboarding) | ✅ |
@@ -41,7 +41,7 @@ Department names come from the comments in the legacy script. **Verify each sys_
 ### Things worth confirming with the BA while seeding
 
 - The LUESA & Library block fires for **Public Health**, and the comment's department list doesn't obviously fit that team. Confirm it's intentional.
-- Finance is disabled in code. Seeding it inactive keeps the history and makes re-enabling a checkbox.
+- Finance was disabled in the legacy code. QA asked for it to be active, so it is seeded active.
 - `1078c76e…afa7` (LUESA) gets **both** CAO and LUESA & Library tasks. Confirm.
 
 ## System properties

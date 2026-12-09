@@ -42,4 +42,4 @@ As a ServiceNow administrator, I want the OFFBOARDING: Employee/Non-Employee - R
 
 1. Public Health Department currently gets an ITS Apps LUESA and Library task. Is that intended?
 2. Land Use and Environmental Services Agency gets both CAO Support and LUESA and Library tasks. Is that intended?
-3. ITS Apps Finance routing is commented out in the current script. Should the route stay inactive?
+3. ~~ITS Apps Finance routing is commented out in the current script. Should the route stay inactive?~~ **Resolved:** QA asked for the Finance route to be active.

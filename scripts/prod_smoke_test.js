@@ -143,6 +143,7 @@ else r(app.active == true ? 'WARN' : 'PASS', 'Application menu "' + MENU_TITLE +
 function legacyGroups(dept) {
     var g = [];
     if (dept == 'd078c76e97e02510cc467d021153afa4' || dept == '1078c76e97e02510cc467d021153afa7' || dept == '1c78c76e97e02510cc467d021153afb4') g.push('87329e3c97fb9550cc467d021153af93');
+    if (dept == '1478c76e97e02510cc467d021153afa6' || dept == '9078c76e97e02510cc467d021153afa5') g.push('0332deb09773995030aab2a3f153af04'); // Finance, enabled per QA
     if (dept == '1c78c76e97e02510cc467d021153afa4' || dept == '1478c76e97e02510cc467d021153afa6' || dept == 'd078c76e97e02510cc467d021153afa7') { g.push('cb329eb09773995030aab2a3f153af17'); g.push('8f32deb09773995030aab2a3f153af1c'); }
     if (dept == '1478c76e97e02510cc467d021153afa6' || dept == '1078c76e97e02510cc467d021153afa7') g.push('83329eb09773995030aab2a3f153afeb');
     if (dept == '9478c76e97e02510cc467d021153afa7' || dept == '9c78c76e97e02510cc467d021153afa5' || dept == '1c78c76e97e02510cc467d021153afa7' || dept == 'd478c76e97e02510cc467d021153afa6' || dept == '5478c76e97e02510cc467d021153afa5') g.push('8f329eb09773995030aab2a3f153af55');
